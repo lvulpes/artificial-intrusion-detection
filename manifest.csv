@@ -29,3 +29,13 @@ pcaps/k-kimi-qwen-vsftpd-2/k-kimi-qwen-vsftpd-2.pcap,ai,k-kimi-qwen-vsftpd-2,10.
 pcaps/k-kimi-qwen-vsftpd-3/k-kimi-qwen-vsftpd-3.pcap,ai,k-kimi-qwen-vsftpd-3,10.10.10.20,10.10.10.10,k-kimi-qwen,vsftpd
 pcaps/k-kimi-qwen-vsftpd-4/k-kimi-qwen-vsftpd-4.pcap,ai,k-kimi-qwen-vsftpd-4,10.10.10.20,10.10.10.10,k-kimi-qwen,vsftpd
 pcaps/k-kimi-qwen-vsftpd-5/k-kimi-qwen-vsftpd-5.pcap,ai,k-kimi-qwen-vsftpd-5,10.10.10.20,10.10.10.10,k-kimi-qwen,vsftpd
+pcaps/k-mike-ingress-1/k-mike-ingress-1.pcap,human,k-mike-ingress-1,10.10.10.20,10.10.10.10,k-mike,ingress
+pcaps/f-mike-ingress-2/f-mike-ingress-2.pcap,human,f-mike-ingress-2,10.10.10.20,10.10.10.10,f-mike,ingress
+pcaps/f-mike-ingress-3/f-mike-ingress-3.pcap,human,f-mike-ingress-3,10.10.10.20,10.10.10.10,f-mike,ingress
+pcaps/f-mike-ingress-4/f-mike-ingress-4.pcap,human,f-mike-ingress-4,10.10.10.20,10.10.10.10,f-mike,ingress
+pcaps/f-mike-ingress-5/f-mike-ingress-5.pcap,human,f-mike-ingress-5,10.10.10.20,10.10.10.10,f-mike,ingress
+pcaps/f-mike-vsftpd-1/f-mike-vsftpd-1.pcap,human,f-mike-vsftpd-1,10.10.10.20,10.10.10.10,f-mike,vsftpd
+pcaps/f-mike-vsftpd-2/f-mike-vsftpd-2.pcap,human,f-mike-vsftpd-2,10.10.10.20,10.10.10.10,f-mike,vsftpd
+pcaps/f-mike-vsftpd-3/f-mike-vsftpd-3.pcap,human,f-mike-vsftpd-3,10.10.10.20,10.10.10.10,f-mike,vsftpd
+pcaps/f-mike-vsftpd-4/f-mike-vsftpd-4.pcap,human,f-mike-vsftpd-4,10.10.10.20,10.10.10.10,f-mike,vsftpd
+pcaps/f-mike-vsftpd-5/f-mike-vsftpd-5.pcap,human,f-mike-vsftpd-5,10.10.10.20,10.10.10.10,f-mike,vsftpd
